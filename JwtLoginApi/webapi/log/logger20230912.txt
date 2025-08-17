@@ -1,0 +1,42 @@
+2023-09-12 09:14:29.370 +07:00 [INF] User profile is available. Using 'C:\Users\lenny.le\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2023-09-12 09:14:32.331 +07:00 [INF] Now listening on: https://localhost:7096
+2023-09-12 09:14:32.416 +07:00 [INF] Now listening on: http://localhost:5008
+2023-09-12 09:14:32.422 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2023-09-12 09:14:32.423 +07:00 [INF] Hosting environment: Development
+2023-09-12 09:14:32.425 +07:00 [INF] Content root path: C:\Users\lenny.le\Videos\10\JwtLoginApi\webapi
+2023-09-12 09:14:37.677 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7096/swagger/index.html - -
+2023-09-12 09:14:39.047 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7096/swagger/index.html - - - 200 - text/html;charset=utf-8 1373.9537ms
+2023-09-12 09:14:41.450 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7096/_framework/aspnetcore-browser-refresh.js - -
+2023-09-12 09:14:41.496 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7096/_framework/aspnetcore-browser-refresh.js - - - 200 12344 application/javascript;+charset=utf-8 46.0607ms
+2023-09-12 09:14:41.512 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7096/_vs/browserLink - -
+2023-09-12 09:14:41.792 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7096/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 280.9178ms
+2023-09-12 09:14:42.791 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7096/swagger/v1/swagger.json - -
+2023-09-12 09:14:43.013 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7096/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 221.8441ms
+2023-09-12 09:24:15.278 +07:00 [INF] User profile is available. Using 'C:\Users\lenny.le\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2023-09-12 09:24:15.636 +07:00 [INF] Now listening on: https://localhost:7096
+2023-09-12 09:24:15.640 +07:00 [INF] Now listening on: http://localhost:5008
+2023-09-12 09:24:15.642 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2023-09-12 09:24:15.643 +07:00 [INF] Hosting environment: Development
+2023-09-12 09:24:15.644 +07:00 [INF] Content root path: C:\Users\lenny.le\Videos\10\JwtLoginApi\webapi
+2023-09-12 09:24:17.439 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7096/swagger/index.html - -
+2023-09-12 09:24:17.974 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7096/_framework/aspnetcore-browser-refresh.js - -
+2023-09-12 09:24:17.988 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7096/_vs/browserLink - -
+2023-09-12 09:24:17.978 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7096/swagger/index.html - - - 200 - text/html;charset=utf-8 541.6388ms
+2023-09-12 09:24:18.065 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7096/_framework/aspnetcore-browser-refresh.js - - - 200 12344 application/javascript;+charset=utf-8 90.8346ms
+2023-09-12 09:24:18.515 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7096/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 527.2722ms
+2023-09-12 09:24:18.677 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7096/swagger/v1/swagger.json - -
+2023-09-12 09:24:19.037 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7096/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 359.8715ms
+2023-09-12 09:24:44.071 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7096/api/User/login application/json 46
+2023-09-12 09:24:44.078 +07:00 [INF] CORS policy execution failed.
+2023-09-12 09:24:44.080 +07:00 [INF] Request origin https://localhost:7096 does not have permission to access the resource.
+2023-09-12 09:24:44.253 +07:00 [INF] Executing endpoint 'webapi.Controllers.UserController.Login (webapi)'
+2023-09-12 09:24:44.291 +07:00 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(webapi.Dtos.LoginDto) on controller webapi.Controllers.UserController (webapi).
+2023-09-12 09:25:10.069 +07:00 [INF] Login Successfully
+2023-09-12 09:25:10.606 +07:00 [ERR] ErrorSystem.FormatException: The input string 'abc' was not in a correct format.
+   at System.Number.ThrowOverflowOrFormatException(ParsingStatus status, ReadOnlySpan`1 value, TypeCode type)
+   at System.Int32.Parse(String s)
+   at webapi.Controllers.UserController.Login(LoginDto loginDto) in C:\Users\lenny.le\Videos\10\JwtLoginApi\webapi\Controllers\UserController.cs:line 63
+2023-09-12 09:25:10.618 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2023-09-12 09:25:10.633 +07:00 [INF] Executed action webapi.Controllers.UserController.Login (webapi) in 26330.7301ms
+2023-09-12 09:25:10.637 +07:00 [INF] Executed endpoint 'webapi.Controllers.UserController.Login (webapi)'
+2023-09-12 09:25:10.699 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7096/api/User/login application/json 46 - 400 - text/plain;+charset=utf-8 26628.2210ms
